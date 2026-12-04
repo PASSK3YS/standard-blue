@@ -10,5 +10,5 @@ To install, go to Preferences > Plugins > Install Custom Plugin
 
 Paste the following link in the text box:
 ```
-https://listed.to/p/gWG2LYgCPH
+https://cdn.jsdelivr.net/gh/PASSK3YS/standard-blue@main/ext.json
 ```
